@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishant Yadav | Android & Software Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader" class="loader">
+        <div class="loader-rings">
+            <span></span>
+            <span></span>
+        </div>
+        <p>Loading Portfolio...</p>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="floating-blobs">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+    </div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation -->
+    <nav id="siteNav" class="site-nav">
+        <div class="nav-inner">
+            <a href="#home" class="logo">&lt;Nishant<span>.Dev</span> /&gt;</a>
+            <div class="desktop-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact" class="nav-cta">Hire Me</a>
+            </div>
+            <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div id="mobileDrawer" class="mobile-drawer">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+            <div class="mobile-socials">
+                <a href="https://github.com/nishantyadav" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/nishantyadav" target="_blank">LinkedIn</a>
+                <a href="#contact" class="drawer-cta">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-pad">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+                <div class="status-pill">
+                    <span></span> Available for Internships
+                </div>
+                <h1>Hi, I'm <span>Nishant Yadav</span></h1>
+                <h2>Android Developer & Software Engineering Student</h2>
+                <p>I'm a third-year BCA student building modern Android applications and clean software systems. Specialized in Kotlin, Java, and modern web tech. Passionate about software architecture, Linux, and developer tools.</p>
+                <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+                    <a href="#projects" class="btn-primary">View Projects &rarr;</a>
+                    <a href="#contact" class="btn-primary" style="background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1);">Hire Me</a>
+                </div>
+                <div class="social-row">
+                    <a href="https://github.com/nishantyadav" target="_blank">GitHub</a>
+                    <a href="https://linkedin.com/in/nishantyadav" target="_blank">LinkedIn</a>
+                    <a href="mailto:nishant0yadav@proton.me">Email</a>
+                </div>
+            </div>
+            <div class="scroll-cue">Scroll Down <span></span></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-pad">
+            <div class="section">
+                <div class="section-heading left reveal">
+                    <p>About Me</p>
+                    <h2>My Journey & Passion</h2>
+                    <span></span>
+                </div>
+                <div class="about-grid">
+                    <div class="terminal-card glass-card reveal">
+                        <div class="terminal-bar">
+                            <div><span></span><span></span><span></span></div>
+                            <p>nishant-dev.sh</p>
+                            <i></i>
+                        </div>
+                        <div class="terminal-body">
+                            <p><b>// 1. Initialize developer profile</b></p>
+                            <p>$ cat developer.json</p>
+                            <div class="code-block">
+                                "name": "Nishant Yadav",<br>
+                                "role": "Aspiring Android & Software Developer",<br>
+                                "education": "BCA Student, 3rd Year",<br>
+                                "college": "Shree Damodar College, Goa",<br>
+                                "focus": ["Android Development", "Software Architecture", "Backend Engineering"]
+                            </div>
+                            <br>
+                            <p><b>// 2. Running skills diagnostic</b></p>
+                            <p>$ ./run-diagnostics.py --verbose</p>
+                            <p class="success">OK Languages: Kotlin, Java, Python, JavaScript, SQL, C</p>
+                            <p class="success">OK Tools: Android Studio, VS Code, Zed, Git, Linux</p>
+                            <p class="cursor-line">$ <span></span></p>
+                        </div>
+                    </div>
+                    <div class="about-copy reveal">
+                        <p>I am a third-year Bachelor of Computer Applications (BCA) student with a passion for software development. My journey began with academic coursework in programming fundamentals, then expanded into building responsive applications and configuring customized Linux environments.</p>
+                        <p>I enjoy system architecture, clean interfaces for mobile applications, and efficient backend services. My primary focus is Android development, where I strive to write optimized, scalable, and responsive applications in Kotlin.</p>
+                        <div class="pillar-grid">
+                            <article class="glass-card">
+                                <strong>Mobile</strong>
+                                <h3>Android Focus</h3>
+                                <p>Kotlin & Java app design with Android Studio</p>
+                            </article>
+                            <article class="glass-card">
+                                <strong>Code</strong>
+                                <h3>Clean Code</h3>
+                                <p>SOLID principles and modular structures</p>
+                            </article>
+                            <article class="glass-card">
+                                <strong>Tools</strong>
+                                <h3>Linux & Tools</h3>
+                                <p>Power-user terminal workflow & automation</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-pad">
+            <div class="section">
+                <div class="section-heading reveal">
+                    <p>Skills & Tech</p>
+                    <h2>My Technical Stack</h2>
+                    <span></span>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card glass-card reveal">
+                        <div>
+                            <strong>{ }</strong>
+                            <h3>Languages</h3>
+                        </div>
+                        <p>
+                            <span>Kotlin</span><span>Java</span><span>Python</span><span>JavaScript</span><span>SQL</span><span>C</span>
+                        </p>
+                    </div>
+                    <div class="skill-card glass-card reveal">
+                        <div>
+                            <strong>Web</strong>
+                            <h3>Web Development</h3>
+                        </div>
+                        <p>
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span>
+                        </p>
+                    </div>
+                    <div class="skill-card glass-card reveal">
+                        <div>
+                            <strong>DB</strong>
+                            <h3>Database Systems</h3>
+                        </div>
+                        <p>
+                            <span>MySQL</span><span>SQLite</span><span>Room DB</span><span>Firebase</span>
+                        </p>
+                    </div>
+                    <div class="skill-card glass-card reveal">
+                        <div>
+                            <strong>Tool</strong>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <p>
+                            <span>Git & GitHub</span><span>Android Studio</span><span>VS Code</span><span>Zed Editor</span><span>Linux</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-pad">
+            <div class="section">
+                <div class="section-heading reveal">
+                    <p>Portfolio</p>
+                    <h2>Featured Projects</h2>
+                    <span></span>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card glass-card reveal">
+                        <div class="project-art blue">Mobile</div>
+                        <div>
+                            <h3>College Notice App</h3>
+                            <p>A modern Android application built using Kotlin and Jetpack Compose with Firebase notifications, offline Room DB cache, and role-based admin features.</p>
+                            <div class="tag-row">
+                                <span>Kotlin</span><span>Jetpack Compose</span><span>Firebase</span><span>Room DB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/nishantyadav/college-notice-app" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card reveal">
+                        <div class="project-art orange">Fuel</div>
+                        <div>
+                            <h3>Macro Tracker Android App</h3>
+                            <p>An Android app for tracking daily nutritional intake and macros using Java, SQLite, and animated chart visualizations.</p>
+                            <div class="tag-row">
+                                <span>Java</span><span>Android SDK</span><span>SQLite</span><span>Charts</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/nishantyadav/macro-tracker" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card reveal">
+                        <div class="project-art green">Web</div>
+                        <div>
+                            <h3>Recipe Finder</h3>
+                            <p>A responsive recipe search app with filtering, bookmarking, and smooth list transitions.</p>
+                            <div class="tag-row">
+                                <span>HTML</span><span>CSS3</span><span>Recipe API</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/nishantyadav/recipe-finder" target="_blank">GitHub</a>
+                                <a href="https://recipefinder-demo.netlify.app" target="_blank" class="live">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card reveal">
+                        <div class="project-art indigo">LMS</div>
+                        <div>
+                            <h3>Mini LMS (Edustream)</h3>
+                            <p>A learning management web application for course coordination, lecturer uploads, and student file access.</p>
+                            <div class="tag-row">
+                                <span>PHP</span><span>MySQL</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/nishantyadav/edustream-lms" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card reveal">
+                        <div class="project-art pink">Code</div>
+                        <div>
+                            <h3>Portfolio Website</h3>
+                            <p>My personal portfolio website with a dark interface, glass UI, responsive layout, and expressive micro-interactions.</p>
+                            <div class="tag-row">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/nishantyadav/resume-site" target="_blank">GitHub</a>
+                                <a href="#home" class="live">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section-pad">
+            <div class="section">
+                <div class="section-heading left reveal">
+                    <p>Academic Path</p>
+                    <h2>Education Timeline</h2>
+                    <span></span>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">ED</div>
+                        <div class="glass-card">
+                            <p class="date">2024 - 2027 (Expected) / Current Third Year Student</p>
+                            <h3>Bachelor of Computer Applications (BCA)</h3>
+                            <h4>Shree Damodar College of Commerce & Economics, Margao, Goa</h4>
+                            <ul>
+                                <li>Relevant Coursework: Web Development, DBMS, OOP, Data Structures, Software Engineering, Agile Methodologies.</li>
+                                <li>Practicing modern software development through projects and code customization.</li>
+                                <li>Maintaining a strong academic profile and participating in campus technical activities.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">HS</div>
+                        <div class="glass-card">
+                            <p class="date">Completed 2024 / Graduated</p>
+                            <h3>Higher Secondary School Certificate (Science)</h3>
+                            <h4>Goa Board of Secondary & Higher Secondary Education</h4>
+                            <ul>
+                                <li>Core Subjects: Physics, Chemistry, Mathematics, Computer Science.</li>
+                                <li>Developed foundational logic, problem-solving, and basic coding constructs.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-pad">
+            <div class="section">
+                <div class="section-heading left reveal">
+                    <p>Internship & Experience</p>
+                    <h2>Professional Readiness</h2>
+                    <span></span>
+                </div>
+                <div class="experience-card glass-card reveal">
+                    <div>
+                        <span class="mini-pill">Open to Internships</span>
+                        <h3>Software / Android Developer Intern Candidate</h3>
+                        <h4>Seeking summer / fall 2026/2027 internship opportunities</h4>
+                        <p>As a third-year BCA student, I am looking for a web or mobile development internship where I can contribute, learn, and collaborate on real-world products.</p>
+                        <a href="#contact" class="btn-primary" style="margin-top:1.5rem;">Let's collaborate &rarr;</a>
+                        <div class="ready-card">
+                            <span>Ready to Onboard</span>
+                            <small>Available | Goa, India or Remote</small>
+                        </div>
+                    </div>
+                    <div>
+                        <h5>What I Bring to the Table</h5>
+                        <ul class="check-list">
+                            <li>Strong foundations in Kotlin & Java for Android development.</li>
+                            <li>Familiar with Android SDK, layouts, SQLite, and Jetpack Compose.</li>
+                            <li>Experienced with Git & GitHub version control and collaboration.</li>
+                            <li>Hands-on experience with MySQL and modern web technologies.</li>
+                            <li>Self-motivated learner eager to contribute and receive feedback.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-pad">
+            <div class="section">
+                <div class="section-heading left reveal">
+                    <p>Get in Touch</p>
+                    <h2>Contact Me</h2>
+                    <span></span>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>Let's Discuss a Project</h3>
+                        <p>I am open to internship opportunities, freelance tasks, and academic collaborations. Drop me a line or send an email and I will get back to you as soon as possible.</p>
+                        <div class="contact-card glass-card">
+                            <strong>@</strong>
+                            <div>
+                                <small>Email Me</small>
+                                <a href="mailto:nishant0yadav@proton.me" style="color:white; font-weight:600;">nishant0yadav@proton.me</a>
+                            </div>
+                        </div>
+                        <div class="contact-card glass-card">
+                            <strong>📍</strong>
+                            <div>
+                                <small>Location</small>
+                                <p style="color:white; font-weight:600; margin:0;">Cuncolim, Goa, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-card glass-card">
+                            <strong>🔗</strong>
+                            <div>
+                                <small>Find me on</small>
+                                <div style="display:flex; gap:1rem; margin-top:.25rem;">
+                                    <a href="https://github.com/nishantyadav" target="_blank" style="color:white; font-weight:600;">GitHub</a>
+                                    <a href="https://linkedin.com/in/nishantyadav" target="_blank" style="color:white; font-weight:600;">LinkedIn</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="contactForm" class="contact-form glass-card reveal">
+                        <label>
+                            Full Name
+                            <input type="text" name="name" placeholder="John Doe" required>
+                        </label>
+                        <label>
+                            Email Address
+                            <input type="email" name="email" placeholder="john@example.com" required>
+                        </label>
+                        <label>
+                            Message
+                            <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </label>
+                        <div id="formError" class="form-error"></div>
+                        <div id="formSuccess" class="form-success">
+                            <strong>Message Sent!</strong>
+                            <p>Thank you for reaching out. I'll get back to you shortly!</p>
+                        </div>
+                        <button type="submit" id="submitBtn" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Nishant Yadav. All rights reserved.</p>
+        <button id="toTop" aria-label="Scroll to top">&uarr;</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
